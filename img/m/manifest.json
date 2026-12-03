@@ -1,0 +1,525 @@
+{
+ "truck-dusk": {
+  "w": 1440,
+  "h": 1080,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1440
+  ],
+  "alt": "A Cisco Heating & Cooling Pros service pickup parked in front of a large lit house at dusk",
+  "kind": "own"
+ },
+ "crew-fleet": {
+  "w": 1400,
+  "h": 925,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1400
+  ],
+  "alt": "The Cisco crew lined up in front of the company van and pickups",
+  "kind": "own"
+ },
+ "training": {
+  "w": 1536,
+  "h": 1286,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1536
+  ],
+  "alt": "A Cisco technician demonstrating equipment to a group of trainees",
+  "kind": "own"
+ },
+ "training-2": {
+  "w": 900,
+  "h": 675,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Cisco technicians training at a demo board in a basement",
+  "kind": "own"
+ },
+ "roof-pair": {
+  "w": 1938,
+  "h": 2259,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "Two Cisco crew members on a commercial flat roof",
+  "kind": "own"
+ },
+ "roof-trane": {
+  "w": 2954,
+  "h": 3079,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "Two Cisco crew members beside a large Trane rooftop unit",
+  "kind": "own"
+ },
+ "roof-set": {
+  "w": 900,
+  "h": 1200,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Two Cisco technicians setting a commercial rooftop unit",
+  "kind": "own"
+ },
+ "roof-red": {
+  "w": 304,
+  "h": 406,
+  "sizes": [
+   304
+  ],
+  "alt": "A Cisco technician servicing a commercial rooftop unit",
+  "kind": "own"
+ },
+ "crane": {
+  "w": 338,
+  "h": 338,
+  "sizes": [
+   338
+  ],
+  "alt": "A crane lifting rooftop equipment beside a Cisco flatbed truck",
+  "kind": "own"
+ },
+ "furnace-pair": {
+  "w": 900,
+  "h": 1200,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Two Cisco technicians beside a newly installed furnace in a basement",
+  "kind": "own"
+ },
+ "furnace-carry": {
+  "w": 381,
+  "h": 508,
+  "sizes": [
+   381
+  ],
+  "alt": "Two Cisco technicians setting a furnace in a basement",
+  "kind": "own"
+ },
+ "basement-crew": {
+  "w": 4032,
+  "h": 2268,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "Two Cisco technicians in a basement mechanical room with a new boiler and water heater",
+  "kind": "own"
+ },
+ "basement-pose": {
+  "w": 516,
+  "h": 290,
+  "sizes": [
+   480,
+   516
+  ],
+  "alt": "Two crew members in Cisco jackets in a finished boiler room",
+  "kind": "own"
+ },
+ "attic-smile": {
+  "w": 900,
+  "h": 675,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A Cisco technician in an attic beside a new horizontal air handler",
+  "kind": "own"
+ },
+ "attic-pair": {
+  "w": 900,
+  "h": 675,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Two Cisco technicians working on an air handler in an attic",
+  "kind": "own"
+ },
+ "attic-platform": {
+  "w": 406,
+  "h": 406,
+  "sizes": [
+   406
+  ],
+  "alt": "A new air handler and ductwork on an attic platform",
+  "kind": "own"
+ },
+ "closet-handler": {
+  "w": 508,
+  "h": 677,
+  "sizes": [
+   480,
+   508
+  ],
+  "alt": "A new air handler in a closet with the Cisco sticker",
+  "kind": "own"
+ },
+ "ladder-ducts": {
+  "w": 900,
+  "h": 1200,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A Cisco technician on a ladder installing ductwork",
+  "kind": "own"
+ },
+ "runtru-red": {
+  "w": 900,
+  "h": 1200,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A Cisco technician beside a new Trane RunTru condenser at a blue-sided house",
+  "kind": "own"
+ },
+ "trane-tech": {
+  "w": 900,
+  "h": 1301,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A Cisco technician beside a new Trane condenser",
+  "kind": "own"
+ },
+ "trane-yard": {
+  "w": 900,
+  "h": 1200,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A new Trane condenser in a fenced side yard",
+  "kind": "own"
+ },
+ "runtru-blocks": {
+  "w": 900,
+  "h": 1200,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A new Trane RunTru condenser on blocks",
+  "kind": "own"
+ },
+ "trane-pair": {
+  "w": 1980,
+  "h": 1485,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "Two new Trane condensers on pads under the Cisco logo",
+  "kind": "own"
+ },
+ "condenser-old": {
+  "w": 304,
+  "h": 406,
+  "sizes": [
+   304
+  ],
+  "alt": "A new condenser installed next to an old unit",
+  "kind": "own"
+ },
+ "condenser-tanks": {
+  "w": 451,
+  "h": 338,
+  "sizes": [
+   451
+  ],
+  "alt": "A Cisco technician connecting a new condenser beside propane tanks",
+  "kind": "own"
+ },
+ "condensers-brick": {
+  "w": 387,
+  "h": 290,
+  "sizes": [
+   387
+  ],
+  "alt": "A Cisco technician with several condensers behind a brick building",
+  "kind": "own"
+ },
+ "water-heater": {
+  "w": 900,
+  "h": 1200,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A Cisco technician beside a new indirect water heater",
+  "kind": "own"
+ },
+ "tankless": {
+  "w": 387,
+  "h": 290,
+  "sizes": [
+   387
+  ],
+  "alt": "A new tankless water heater on a basement wall",
+  "kind": "own"
+ },
+ "ductless-out": {
+  "w": 769,
+  "h": 438,
+  "sizes": [
+   480,
+   769
+  ],
+  "alt": "A Mitsubishi ductless outdoor unit on a wall bracket",
+  "kind": "own"
+ },
+ "ductless-mount": {
+  "w": 381,
+  "h": 508,
+  "sizes": [
+   381
+  ],
+  "alt": "A Cisco technician mounting a ductless outdoor unit",
+  "kind": "own"
+ },
+ "eagle-jacket": {
+  "w": 1148,
+  "h": 2048,
+  "sizes": [
+   480,
+   800,
+   1148
+  ],
+  "alt": "A Cisco technician seen from behind in the eagle-logo jacket",
+  "kind": "own"
+ },
+ "techs-install": {
+  "w": 760,
+  "h": 364,
+  "sizes": [
+   480,
+   760
+  ],
+  "alt": "Two Cisco technicians installing an indoor unit",
+  "kind": "own"
+ },
+ "pickup-tech": {
+  "w": 900,
+  "h": 675,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A Cisco technician in front of the lettered service pickup",
+  "kind": "own"
+ },
+ "pickup-newbuild": {
+  "w": 900,
+  "h": 675,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A Cisco technician with the company pickup at a new-construction house",
+  "kind": "own"
+ },
+ "van-newbuild": {
+  "w": 900,
+  "h": 675,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "The Cisco van at a new-construction home",
+  "kind": "own"
+ },
+ "vans-spring": {
+  "w": 387,
+  "h": 290,
+  "sizes": [
+   387
+  ],
+  "alt": "The Cisco van and pickup at a residential job",
+  "kind": "own"
+ },
+ "ductless-hd": {
+  "w": 2752,
+  "h": 1536,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "A Mitsubishi ductless heat pump outdoor unit on a wall bracket, installed by Cisco (real photo, sharpened by AI)",
+  "kind": "own+ai-enhanced"
+ },
+ "footer-night": {
+  "w": 3168,
+  "h": 1344,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "",
+  "kind": "ai-scene"
+ },
+ "hero-tall": {
+  "w": 1536,
+  "h": 2752,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1536
+  ],
+  "alt": "A Cisco Heating & Cooling Pros service pickup in front of a large lit house at dusk (real photo, with sky and driveway extended by AI)",
+  "kind": "own+ai-extended"
+ },
+ "hero-wide": {
+  "w": 2752,
+  "h": 1536,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "A Cisco Heating & Cooling Pros service pickup in front of a large lit house at dusk (real photo, with the street extended at the right by AI)",
+  "kind": "own+ai-extended"
+ },
+ "svc-ac-install": {
+  "w": 1376,
+  "h": 768,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1376
+  ],
+  "alt": "A new air conditioner condenser on a fresh pad beside a white house (illustration, AI-generated)",
+  "kind": "ai-scene"
+ },
+ "svc-ac-repair": {
+  "w": 1376,
+  "h": 768,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1376
+  ],
+  "alt": "An outdoor air conditioner opened up for repair, with refrigerant gauges on top (illustration, AI-generated)",
+  "kind": "ai-scene"
+ },
+ "svc-commercial": {
+  "w": 1376,
+  "h": 768,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1376
+  ],
+  "alt": "A rooftop heating and cooling unit on a small-town commercial building (illustration, AI-generated)",
+  "kind": "ai-scene"
+ },
+ "svc-heat-pumps": {
+  "w": 1376,
+  "h": 768,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1376
+  ],
+  "alt": "A ductless mini-split unit on the wall of a sunlit living room (illustration, AI-generated)",
+  "kind": "ai-scene"
+ },
+ "svc-heating": {
+  "w": 1376,
+  "h": 768,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1376
+  ],
+  "alt": "A newly installed gas furnace in a clean basement (illustration, AI-generated)",
+  "kind": "ai-scene"
+ },
+ "svc-iaq": {
+  "w": 1376,
+  "h": 768,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1376
+  ],
+  "alt": "A whole-house dehumidifier and media filter beside an air handler (illustration, AI-generated)",
+  "kind": "ai-scene"
+ },
+ "svc-maintenance": {
+  "w": 1376,
+  "h": 768,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1376
+  ],
+  "alt": "A gas furnace opened for a tune-up, with a fresh air filter beside it (illustration, AI-generated)",
+  "kind": "ai-scene"
+ },
+ "svc-water-heaters": {
+  "w": 1376,
+  "h": 768,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1376
+  ],
+  "alt": "A new tank water heater with copper piping in a utility room (illustration, AI-generated)",
+  "kind": "ai-scene"
+ }
+}
